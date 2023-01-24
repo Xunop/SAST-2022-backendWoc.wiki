@@ -1,5 +1,3 @@
-# SpringBoot 整合 MyBatis 常见问题
-
 ## BindingException 绑定异常
 
 1. 检查映射文件的路径配置与实际存储位置是否一致。
