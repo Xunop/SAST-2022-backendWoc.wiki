@@ -14,6 +14,10 @@
 
 右键将 java 这个文件夹选择 Mark Directory as 设置成 Sources Root；
 
-![image-20230125134707148](https://cos.asuka-xun.cc//blog/image-20230125134707148.png)
+![image-20230125134707148](https://cos.asuka-xun.cc/blog/image-20230125134707148.png)
 
-同理，右键将 resources 这个文件夹设置成 Resources Root；右键 pom.xml 这个文件点击 "Add as Maven Project"。
+同理，右键将 resources 这个文件夹设置成 Resources Root；
+
+![resources](https://cos.asuka-xun.cc/blog/image-20230125000402627.png)
+
+右键 pom.xml 这个文件点击 "Add as Maven Project"。
