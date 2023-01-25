@@ -6,3 +6,10 @@ Welcome to the SAST-2022-backendWoc wiki!
 
 希望大家遇到问题能静下心来好好排查，充分利用的资源像搜索引擎等 ~~（压榨你的学长）~~。主要看代码报的错，仔细看还是能看出端倪的。
 
+可能会遇到图片无法正常显示的问题，我也不知道这咋解决，我明明用的自己图床，但是传上来就不同了。如果遇到无法正常显示图片的问题的话，按 f12 直接找我的图床链接吧，或者右键图片的位置，点击 “检查” 会看到如下代码：
+
+```html
+<img src="https://camo.githubusercontent.com/b3c9419b00387c577f4bb9cdb6dbfa2720236acbf6b04239fd1e29a99c9ba18f/68747470733a2f2f636f732e6173756b612d78756e2e63632f626c6f672f696d6167652d32303233303132353134333030353030322e706e67" alt="image-20230125143005002" data-canonical-src="https://cos.asuka-xun.cc/blog/image-20230125143005002.png">
+```
+
+在这里，https://cos.asuka-xun.cc/blog/image-20230125143005002.png 这个链接应该是可以打开看到图片的。
