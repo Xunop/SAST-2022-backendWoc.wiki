@@ -17,4 +17,3 @@
 ![image-20230125134707148](https://cos.asuka-xun.cc//blog/image-20230125134707148.png)
 
 同理，右键将 resources 这个文件夹设置成 Resources Root；右键 pom.xml 这个文件点击 "Add as Maven Project"。
-
