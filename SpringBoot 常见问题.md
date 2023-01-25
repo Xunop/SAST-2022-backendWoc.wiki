@@ -12,15 +12,9 @@
 
 所以我们将一些文件手动设置一下。
 
-右键将 java 这个文件夹设置成 Sources Root；
+右键将 java 这个文件夹选择 Mark Directory as 设置成 Sources Root；
 
-![image-20230125000235804](https://cos.asuka-xun.cc//blog/image-20230125000235804.png)
+![image-20230125134707148](https://cos.asuka-xun.cc//blog/image-20230125134707148.png)
 
-将 resources 这个文件夹设置成 Resources Root；
-
-![image-20230125000402627](https://cos.asuka-xun.cc//blog/image-20230125000402627.png)
-
-右键 pom.xml 这个文件点击 "Add as Maven Project"。
-
-![image-20230125000547278](https://cos.asuka-xun.cc//blog/image-20230125000547278.png)
+同理，右键将 resources 这个文件夹设置成 Resources Root；右键 pom.xml 这个文件点击 "Add as Maven Project"。
 
